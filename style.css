@@ -1,0 +1,353 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #ff9b78;
+}
+
+
+
+.navigation {
+    background-color: #008b8b;
+
+    display: flex;
+    align-items: center;
+
+    gap: 4.5rem;
+
+    padding: 1rem 4rem;
+}
+
+.navigation a {
+    color: #ff8565;
+
+    text-decoration: none;
+
+    font-size: 1.1rem;
+}
+
+
+
+.top-space {
+    height: 11.5rem;
+
+    background-color: #ff9b78;
+}
+
+
+
+.club-name {
+    height: 7rem;
+
+    background-color: #80513e;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.club-name h1 {
+    margin: 0;
+
+    color: #ff8867;
+
+    font-size: 2rem;
+
+    font-weight: normal;
+}
+
+
+
+.introduction {
+    padding: 18rem 1.1rem 5rem;
+}
+
+.introduction h2 {
+    margin: 0 0 1.2rem;
+
+    color: #fff000;
+
+    font-size: 1.7rem;
+}
+
+.introduction p {
+    margin: 0 0 1rem;
+
+    color: white;
+
+    font-size: 1.1rem;
+
+    line-height: 1.5;
+}
+
+.introduction a {
+    color: #403b99;
+}
+
+
+.image-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 3rem;
+
+    padding: 0 1.5rem 5rem;
+}
+
+.image-row img {
+    width: 31.5%;
+
+    height: 19rem;
+
+    object-fit: cover;
+}
+
+
+
+.testimonial {
+    background-color: #008b8b;
+
+    padding: 3rem 1.1rem;
+
+    min-height: 22rem;
+}
+
+.quote {
+    margin: 0;
+
+    color: #fff000;
+
+    font-size: 2.5rem;
+
+    line-height: 1.35;
+}
+
+.person {
+    margin-top: 1.5rem;
+
+    color: #fff000;
+
+    font-size: 1rem;
+}
+
+
+
+.top-images {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 4rem;
+
+    padding: 3rem 1.8rem 7rem;
+}
+
+.top-images img {
+    width: 31.5%;
+
+    height: 25rem;
+
+    object-fit: cover;
+}
+
+
+
+.join {
+    text-align: center;
+
+    padding: 0 1rem 4rem;
+}
+
+.join h2 {
+    margin: 0 0 2rem;
+
+    color: #fff000;
+
+    font-size: 2.3rem;
+
+    font-weight: normal;
+}
+
+.join img {
+    display: block;
+
+    width: 50%;
+
+    margin: 0 auto;
+}
+
+
+.meeting {
+    text-align: center;
+
+    padding: 0 1rem 2rem;
+}
+
+.meeting h2 {
+    margin: 0;
+
+    color: #fff000;
+
+    font-size: 1.9rem;
+
+    font-weight: normal;
+}
+
+
+
+.bottom-navigation {
+    margin-top: 0;
+}
+
+
+@media screen and (max-width: 900px) {
+
+    .navigation {
+        gap: 2rem;
+
+        padding: 1rem 2rem;
+    }
+
+    .introduction {
+        padding-top: 10rem;
+    }
+
+    .image-row {
+        gap: 1.5rem;
+    }
+
+    .image-row img {
+        height: 15rem;
+    }
+
+    .top-images {
+        gap: 1.5rem;
+    }
+
+    .top-images img {
+        height: 20rem;
+    }
+
+    .quote {
+        font-size: 2rem;
+    }
+
+    .join img {
+        width: 65%;
+    }
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    /* Navigation */
+
+    .navigation {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 0.8rem;
+
+        padding: 1rem 1.5rem;
+    }
+
+
+
+    .top-space {
+        height: 7rem;
+    }
+
+
+
+    .club-name {
+        height: 6rem;
+
+        text-align: center;
+    }
+
+    .club-name h1 {
+        font-size: 1.5rem;
+    }
+
+
+
+    .introduction {
+        padding: 6rem 1.2rem 3rem;
+    }
+
+    .introduction h2 {
+        font-size: 1.4rem;
+    }
+
+    .introduction p {
+        font-size: 1rem;
+    }
+
+
+    .image-row {
+        flex-direction: column;
+
+        gap: 1.5rem;
+
+        padding: 0 1.2rem 3rem;
+    }
+
+    .image-row img {
+        width: 100%;
+
+        height: 15rem;
+    }
+
+
+
+    .testimonial {
+        padding: 3rem 1.2rem;
+
+        min-height: 18rem;
+    }
+
+    .quote {
+        font-size: 1.7rem;
+    }
+
+
+
+    .top-images {
+        flex-direction: column;
+
+        gap: 1.5rem;
+
+        padding: 1.5rem 1.2rem 4rem;
+    }
+
+    .top-images img {
+        width: 100%;
+
+        height: 15rem;
+    }
+
+
+
+    .join h2 {
+        font-size: 1.8rem;
+    }
+
+    .join img {
+        width: 100%;
+    }
+
+
+    .meeting h2 {
+        font-size: 1.4rem;
+    }
+
+}
